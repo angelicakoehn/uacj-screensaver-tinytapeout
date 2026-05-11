@@ -1,0 +1,8 @@
+{
+  "project": "uacj_screensaver",
+  "author": "Angelica Morales Gallegos",
+  "top_module": "tt_um_tinytapeout_logo_screensaver",
+  "tiles": 1,
+  "description": "DVD-style screensaver with UACJ and A.M.G logo using Tiny VGA on TinyTapeout",
+  "language": "verilog"
+}
